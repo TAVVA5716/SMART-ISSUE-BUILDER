@@ -1,0 +1,75 @@
+:root {
+  /* Soft Purple / Lavender Palette */
+  --primary: #9b59b6;
+  /* Amethyst - Soft Purple */
+  --primary-hover: #8e44ad;
+  /* Wisteria - Darker Purple */
+  --secondary: #95a5a6;
+  /* Concrete - Gray */
+  --background: #fdf2e9;
+  /* Very soft warm white/cream */
+  --surface: #ffffff;
+  --text-main: #2c3e50;
+  /* Midnight Blue (Dark Gray) */
+  --text-muted: #7f8c8d;
+  --success: #2ecc71;
+  /* Emerald */
+  --warning: #f1c40f;
+  /* Sunflower */
+  --danger: #e74c3c;
+  /* Alizarin */
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--background);
+  /* Soft warm gradient */
+  background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-main);
+  margin-top: 0;
+  font-weight: 700;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  border: 1px solid #dcdde1;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(155, 89, 182, 0.1);
+}

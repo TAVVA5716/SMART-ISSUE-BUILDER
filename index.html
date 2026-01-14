@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>smart-issue-board</title>
+  <style>
+    #error-display {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #ffe6e6;
+      color: #d8000c;
+      padding: 20px;
+      z-index: 9999;
+      display: none;
+      font-family: monospace;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="error-display"></div>
+  <div id="root"></div>
+  <script>
+    window.onerror = function (message, source, lineno, colno, error) {
+      var display = document.getElementById('error-display');
+      display.style.display = 'block';
+      display.innerText += 'Error: ' + message + '\nAt: ' + source + ':' + lineno + ':' + colno + '\n\n';
+    };
+  </script>
+  <script type="module" src="./src/main.jsx"></script>
+</body>
+
+</html>
